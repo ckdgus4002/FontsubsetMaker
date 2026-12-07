@@ -1,4 +1,4 @@
-# Fontsubset-Maker
+# Fontsubset Maker
 
 <img src="docs/icon.png" width="256" height="144" alt="FontsubsetMaker">
 
