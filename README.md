@@ -1,6 +1,6 @@
 # Fontsubset Maker
 
-<img src="docs/icon.png" width="256" height="144" alt="FontsubsetMaker">
+<img width="604" alt="FontsubsetMaker" src="https://github.com/user-attachments/assets/45cea8c0-a297-406d-980a-cc98b1182466">
 
 Make Fontsubset in your Unity project.
 
