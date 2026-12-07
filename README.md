@@ -1,8 +1,11 @@
 # Fontsubset Maker
 
-<img width="604" alt="FontsubsetMaker" src="https://github.com/user-attachments/assets/45cea8c0-a297-406d-980a-cc98b1182466">
+
+<img width="604" alt="FontsubsetMaker" src="https://github.com/user-attachments/assets/c59ae271-a17d-4382-8ed7-1395c9ae3bc0">
+
 
 Make Fontsubset in your Unity project.
+
 
     ForWindows
     
@@ -13,3 +16,4 @@ Make Fontsubset in your Unity project.
         3. Modify pahts in "FontsubsetMaker.cs".
         4. "Tools" -> "Fontsubset Maker" -> "Collect Texts > Export subset.txt > Make Fontsubset"
         5. Check your Fontsubsets.
+
